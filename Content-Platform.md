@@ -2,6 +2,10 @@
 # Design
 This website will be built by engineering team from start to finish. No external resources will be used for this, we will heavily rely on UX/UI guidelines that we already have. 
 
+![](https://github.com/saberespoder/officespace/blob/master/sepcontent/Screen%20Shot%202017-02-15%20at%2023.32.01.png)
+
+![](https://github.com/saberespoder/officespace/blob/master/sepcontent/Screen%20Shot%202017-02-15%20at%2023.32.01.png)
+
 # Overview
 Speed of execution on this project will be achieve by not building anything on our own. We will use open-source frameworks Middleman to create a blog platform and all plugins that go along with it. Our own UX/UI guidelines will be used to minimise work on website design. We will use Contenful service to manage dynamically content on a website. CircleCi or Travis CI will be used to update our website. AWS will be our highly available cloud storage provider.
 Website will require low maintenance and will be really fast and SEO efficient since it’s a static blog engine. It also means we don’t have to worry about hackers, server load and it will not affect our main servers. All integration with SEP platform will be provided through service API and RSS feeds.
