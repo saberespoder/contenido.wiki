@@ -23,7 +23,7 @@ Use a separate domain for this project: http://blog.saberespoder.com or http://c
 # Services
 * https://www.contentful.com/ - content management platform
 * http://circleci.com - will publish and update website, then data in contentful platform was changed
-* heroku at first, then move to AWS
+* AWS
 
 # Proposed Roadmap
 
