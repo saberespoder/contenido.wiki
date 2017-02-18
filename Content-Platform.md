@@ -2,6 +2,8 @@
 # Design
 This website will be built by engineering team from start to finish. No external resources will be used for this, we will heavily rely on UX/UI guidelines that we already have. 
 
+https://github.com/saberespoder/sep-guidelines
+
 ![](https://github.com/saberespoder/officespace/blob/master/sepcontent/Screen%20Shot%202017-02-15%20at%2023.32.01.png)
 
 ![](https://github.com/saberespoder/officespace/blob/master/sepcontent/Screen%20Shot%202017-02-15%20at%2023.32.01.png)
