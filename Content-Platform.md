@@ -50,6 +50,7 @@ Use a separate domain for this project: http://blog.saberespoder.com or http://c
 * SEO: Should have description tags and other required by google
 
 ## Version 3 (2 week)
+* Build a search using DuckDuckGo or Google
 * Publishing through SEP platform
 * SEO: Connected with SEP facebook account
 * SEO: SSL enabled
