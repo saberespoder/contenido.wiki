@@ -6,7 +6,7 @@ https://github.com/saberespoder/sep-guidelines
 
 ![](https://github.com/saberespoder/officespace/blob/master/sepcontent/Screen%20Shot%202017-02-15%20at%2023.32.01.png)
 
-![](https://github.com/saberespoder/officespace/blob/master/sepcontent/Screen%20Shot%202017-02-15%20at%2023.32.01.png)
+![](https://github.com/saberespoder/officespace/blob/master/sepcontent/Screen%20Shot%202017-02-15%20at%2023.31.52.png)
 
 # Overview
 Speed of execution on this project will be achieve by not building anything on our own. We will use open-source frameworks Middleman to create a blog platform and all plugins that go along with it. Our own UX/UI guidelines will be used to minimise work on website design. We will use Contenful service to manage dynamically content on a website. CircleCi or Travis CI will be used to update our website. AWS will be our highly available cloud storage provider.
