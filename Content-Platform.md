@@ -44,6 +44,7 @@ Use a separate domain for this project: http://blog.saberespoder.com or http://c
 ## Version 2 (2 weeks)
 * Script to move content from sepcontent, to new content platform
 * Email subscription ( getdrip.com, postmark.com or sendgrid - your choice)
+* SMO: All articles have to contain `og` meta tags to be shareable with expected titles, descriptions and images: https://blog.kissmetrics.com/open-graph-meta-tags/
 * SEO: should have structured data:
 * SEO: Structured data is presented for better indexing speed https://search.google.com/structured-data/testing-tool/u/0/
 * SEO: Should rank 100% at https://developers.google.com/speed/pagespeed
