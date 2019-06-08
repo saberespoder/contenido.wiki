@@ -1,6 +1,4 @@
-Welcome to the sepcontent-v2 wiki!
-
+Articles publishing lifecycle:
 
 Production domain:
-http://comunidad.saberespoder.com/
-
+http://contenido.saberespoder.com
